@@ -16,7 +16,9 @@ You can type \'quit\' at any time during the trivia to stop early and see your s
 # -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # STEP 1
+
 # Using class as the data structure to represent Question with its objects
+
 class Question:
     def __init__(self, prompt, choices, answer):
         self.prompt = prompt
@@ -27,7 +29,9 @@ class Question:
 # -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # STEP 2
+
 # Adding all the trivia questions into the question bank using the Question object
+
 question_bank = [
     Question("What is the capital of Japan?", ["Seoul", "Beijing", "Tokyo", "Bangkok"], "c"),
     Question("Which planet is known as the Red Planet?", ["Venus", "Mars", "Jupiter", "Saturn"], "b"),
@@ -84,6 +88,7 @@ question_bank = [
 # ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # STEP 3
+
 # Ask one question
 
 # Assigning letters for the respective choices in a list
@@ -134,6 +139,7 @@ def ask_question(question):
 # STEP 4
 
 # Show results with score, total and percentage
+
 def show_results(score, total):
     if total == 0:
         print("\nUh oh, You didn\'t answer any of the trivia questions, so there\'s no score to show! 😞")
@@ -155,6 +161,7 @@ def show_results(score, total):
 # STEP 5
 
 # Main quiz loop which shows the score at the end of the trivia game
+
 def run_quiz():
     shuffled_questions = question_bank.copy()  # to prevent rearranging the original question bank list using .copy() which makes a duplicate of the list
     random.shuffle(shuffled_questions)
